@@ -19,7 +19,7 @@ A physical body contains the following properties:
 | tilesetReference      | technical field used to identify the image in the tileset |
 | tilesetCoord | technical field used to identify the image in the tileset |
 | layer | set to "ground" or "prop", depending on the body layer |
-| allowFlying | defines if flying characters can cross this body. This property is also used by the "field of vision" algorithm to check if the vision may cross the body or if it's blocked |
+| allowFlying | defines if flying characters can cross this body. This property is also used by the "field of vision" algorithm to check if the vision is blocked by the body |
 | allowTerrestrial | defines if terrestrial characters can cross this body. Right now, characters don't have a property to set their type so they're all considered terrestrial |
 | allowAquatic | defines if aquatic characters can cross this body |
 | allowUnderground | defines if underground characters can cross this body |

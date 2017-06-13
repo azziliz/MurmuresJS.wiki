@@ -7,6 +7,6 @@
 |engine Received From Server|initialize gameEngine<br/>**emit 'requestCrawlUi'** |initialize gameEngine<br/>**emit 'requestEditorUi'** |               |
 | request CrawlUi|               |               | draw Crawl UI<br/>(canvases, char panels)<br/>**emit 'windowReady'**|               |
 | request EditorUi|               |               | draw Editor UI<br/>(canvases, tile atlas, physics editor)<br/>**emit 'windowReady'**|               |
-| window Ready|**emit 'initCrawl'**|**emit 'initEditor'**|               |               |
-|    init Crawl|               |               | refresh heroes and mobs panels | draw level on canvases |
-|    init Editor|               |               | ? | draw level on canvases |
+| window Ready|**emit 'renderFullEngine'**<br/>**emit 'refreshCrawlUi'**|**emit 'renderFullEngine'**|               |               |
+|refresh CrawlUi|               |               | refresh heroes and mobs panels | |
+|render Full Engine|               |               |  | draw level on canvases |

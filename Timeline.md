@@ -11,7 +11,7 @@ The action will be effective in the timeLine when game will reach actual positio
 
 In a turn, if there is several creatures have action's choice to do :
 * Game will first solve action reached at this turn
-* * if several action reached end of turn, there is no order to resolve them, all are resolved in same time.
+** if several action reached end of turn, there is no order to resolve them, all are resolved in same time.
 * * (option) if several action reached end of turn, action'owner initiative is used to determine order of resolution
 * * * if a creature died before action's resolution, action is cancelled
 * * * (option) a default behavior is defined for each action about cancellation, consequence of dying (int he condition the action has reached end of turn, partial accomplished action are juste cancelled)

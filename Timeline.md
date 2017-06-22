@@ -9,7 +9,7 @@ Game will go to the nearest turn where a creature (or hero) is positionned. The 
 Each action has a cost in Action Point.
 The action will be effective in the timeLine when game will reach actual position + action's cost.
 
-In a turn, if there is several creatures have action's choice to do :
+In a turn, if there is several creatures which have action's choice to do :
 * Game will first solve action reached at this turn
 * * if several action reached end of turn, there is no order to resolve them, all are resolved in same time.
 * * (option) if several action reached end of turn, action'owner initiative is used to determine order of resolution
